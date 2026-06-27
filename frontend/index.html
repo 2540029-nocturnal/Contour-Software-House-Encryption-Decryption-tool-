@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contour Software - Secure File Encryption & Decryption</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 50%, #0a0e27 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 800px;
+            z-index: 1;
+            animation: slideIn 1s ease-out;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            background: linear-gradient(90deg, #00d4ff, #00ffff, #00d4ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 30px rgba(0, 212, 255, 0.5);
+            letter-spacing: 2px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: #a8a8a8;
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .shield-icon {
+            font-size: 5rem;
+            margin-bottom: 1rem;
+            color: #00d4ff;
+            animation: float 3s ease-in-out infinite;
+            text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 4rem 0;
+            padding: 3rem 2rem;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, rgba(26, 31, 58, 0.6) 0%, rgba(10, 14, 39, 0.6) 100%);
+            border: 2px solid rgba(0, 212, 255, 0.3);
+            border-radius: 10px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 30px rgba(0, 212, 255, 0.5);
+            border-color: #00ffff;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            color: #00d4ff;
+            margin-bottom: 1rem;
+        }
+
+        .feature-title {
+            color: #00ffff;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-desc {
+            color: #a8a8a8;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        footer {
+            background: linear-gradient(90deg, rgba(10, 14, 39, 0.95) 0%, rgba(26, 31, 58, 0.95) 100%);
+            border-top: 2px solid #00d4ff;
+            padding: 2rem;
+            text-align: center;
+            color: #a8a8a8;
+        }
+
+        .animated-background {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            opacity: 0.1;
+            background-image: 
+                radial-gradient(circle at 20% 50%, #00d4ff 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, #00ffff 0%, transparent 50%);
+            animation: gradientShift 8s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(50px, 50px); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo" onclick="goHome()" title="Go to Dashboard" style="cursor:pointer;">
+                <i class="fas fa-building logo-icon"></i>
+                <span>Contour Software</span>
+            </div>
+            <nav>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <button onclick="navigateTo('login')" class="btn btn-primary">Login</button>
+                <button onclick="navigateTo('register')" class="btn btn-secondary">Register</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        
+        <section class="hero">
+            <div class="animated-background"></div>
+            <div class="hero-content">
+                <i class="fas fa-lock hero-icon shield-icon"></i>
+                <h1 class="hero-title">Contour Software Encryption & Decryption</h1>
+                <p class="hero-subtitle">
+                    Professional file security built for Contour Software’s Shah-e-Faisal office.
+                    Secure file encryption, decryption, and key management in a polished corporate interface.
+                </p>
+                <div class="hero-buttons">
+                    <button onclick="navigateTo('register')" class="btn btn-primary">
+                        <i class="fas fa-play"></i> Get Started
+                    </button>
+                    <button onclick="navigateTo('login')" class="btn btn-secondary">
+                        <i class="fas fa-sign-in-alt"></i> Login
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="hero-image-section">
+            <div class="container" style="display:grid; grid-template-columns: 1.1fr 0.9fr; gap: 2rem; align-items:center;">
+                <div>
+                    <h2 style="color: #00ffff; font-size: 2rem; margin-bottom: 1rem;">Contour Software Product Visit</h2>
+                    <p style="color: #a8a8a8; line-height:1.8; margin-bottom: 1rem;">
+                        This page highlights the Contour Software encryption/decryption product review for the software house visit.
+                        The prototype demonstrates secure file handling, key management, and compliance-ready encryption workflows.
+                    </p>
+                    <ul style="color: #a8a8a8; line-height:1.8; margin-top:1rem;">
+                        <li>Corporate product review and interview notes for Contour Software.</li>
+                        <li>Secure encryption workflows for file transfer between internal teams.</li>
+                        <li>Prototype-ready tool design with enterprise-grade presentation.</li>
+                    </ul>
+                </div>
+                <div class="hero-image-card">
+                    <img src="images/whatsapp-image.jpeg" alt="Contour Software Encryption Tool" style="width:100%; display:block; border-radius: 16px; border: 2px solid rgba(0,212,255,0.25); box-shadow: 0 0 30px rgba(0,212,255,0.25);">
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="features" style="background: linear-gradient(135deg, rgba(26, 31, 58, 0.3) 0%, rgba(10, 14, 39, 0.3) 100%); padding: 4rem 0;">
+            <div class="container">
+                <h2 style="text-align: center; color: #00ffff; font-size: 2.5rem; margin-bottom: 3rem;">
+                    <i class="fas fa-star"></i> Key Features
+                </h2>
+                <div class="features">
+                    <div class="feature-card">
+                        <i class="fas fa-sync-alt feature-icon"></i>
+                        <h3 class="feature-title">Caesar Cipher</h3>
+                        <p class="feature-desc">Classic encryption algorithm with configurable shift values for securing your data.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-code feature-icon"></i>
+                        <h3 class="feature-title">XOR Encryption</h3>
+                        <p class="feature-desc">Fast and reliable XOR-based encryption for quick file security operations.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-key feature-icon"></i>
+                        <h3 class="feature-title">Key Management</h3>
+                        <p class="feature-desc">Generate, store, and manage encryption keys securely in your account.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-chart-line feature-icon"></i>
+                        <h3 class="feature-title">Activity Reports</h3>
+                        <p class="feature-desc">Track and analyze all encryption and decryption operations with detailed logs.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-user-shield feature-icon"></i>
+                        <h3 class="feature-title">User Profile</h3>
+                        <p class="feature-desc">Secure authentication with password protection and profile management.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-download feature-icon"></i>
+                        <h3 class="feature-title">Export Options</h3>
+                        <p class="feature-desc">Export encrypted files and reports in multiple formats with one click.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="about" style="padding: 4rem 2rem;">
+            <div class="container">
+                <h2 style="color: #00ffff; font-size: 2rem; margin-bottom: 1.5rem;">
+                    <i class="fas fa-info-circle"></i> About This Project
+                </h2>
+                <p style="color: #a8a8a8; line-height: 1.8; margin-bottom: 1rem;">
+                    <strong>Contour Software Encryption & Decryption Tool</strong> is a professional cybersecurity application
+                    designed for secure file handling and data protection. Built with modern technologies and OOP principles,
+                    it provides enterprise-level security features.
+                </p>
+                <h3 style="color: #00d4ff; margin-top: 2rem; margin-bottom: 1rem;">Technology Stack:</h3>
+                <ul style="color: #a8a8a8; margin-left: 2rem; line-height: 2;">
+                    <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript (Vanilla)</li>
+                    <li><strong>Backend:</strong> C++ (Encryption library & CLI/server)</li>
+                    <li><strong>Encryption:</strong> C++ with Caesar & XOR Cipher Algorithms</li>
+                    <li><strong>Database:</strong> SQLite with secure schema</li>
+                    <li><strong>Authentication:</strong> JWT-based token system</li>
+                    <li><strong>Design:</strong> Cybersecurity dark theme with Neon Blue accents</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="interview" style="padding: 4rem 2rem; background: linear-gradient(135deg, rgba(10, 14, 39, 0.35) 0%, rgba(26, 31, 58, 0.35) 100%);">
+            <div class="container">
+                <h2 style="text-align: center; color: #00ffff; font-size: 2.5rem; margin-bottom: 3rem;">
+                    <i class="fas fa-comments"></i> Contour Software Interview Q&A
+                </h2>
+                <div style="display:grid; gap: 2rem;">
+                    <div class="feature-card">
+                        <h3 class="feature-title">Company Overview</h3>
+                        <p class="feature-desc"><strong>Q1:</strong> Can you give us a brief introduction to Contour Software?<br><strong>A:</strong> Contour Software is a Karachi-based software house and subsidiary of Constellation Software Inc., Canada, providing software development and back-office support services for vertical market products in North America and Europe.</p>
+                        <p class="feature-desc"><strong>Q2:</strong> How many employees does your company currently have?<br><strong>A:</strong> We have over 1,000 employees across Karachi and Lahore, working in development, QA, support, and finance.</p>
+                        <p class="feature-desc"><strong>Q3:</strong> What types of clients or markets do you serve?<br><strong>A:</strong> We serve niche vertical markets such as healthcare, municipalities, logistics, and finance, primarily in North America.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-title">Product Focus</h3>
+                        <p class="feature-desc"><strong>Q4:</strong> Can you describe the core product your team is currently working on?<br><strong>A:</strong> One key internal utility product is a file encryption and decryption tool designed to secure sensitive files exchanged between client systems and back-office teams.</p>
+                        <p class="feature-desc"><strong>Q5:</strong> What encryption standards or algorithms does the tool use?<br><strong>A:</strong> The tool uses AES-256 encryption, RSA-2048 key exchange, and SHA-256 hashing for integrity.</p>
+                        <p class="feature-desc"><strong>Q6:</strong> Who are the end users of this tool?<br><strong>A:</strong> Internal data operations and client support teams use it, and client administrators may decrypt reports on their side.</p>
+                        <p class="feature-desc"><strong>Q7:</strong> What problem does this tool solve?<br><strong>A:</strong> It reduces regulatory compliance risk by automating encryption for transmission and secure decryption upon receipt.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-title">Development & Security</h3>
+                        <p class="feature-desc"><strong>Q8:</strong> What development methodology do you follow?<br><strong>A:</strong> Agile with two-week sprints, sometimes blending Waterfall for initial architecture.</p>
+                        <p class="feature-desc"><strong>Q9:</strong> How is the team structured?<br><strong>A:</strong> A project manager, backend developers, QA engineer, security specialist, and frontend developer collaborate on the tool.</p>
+                        <p class="feature-desc"><strong>Q10:</strong> What technologies were used?<br><strong>A:</strong> Core logic in Python and C#, with a Windows Forms GUI and .NET file handling.</p>
+                        <p class="feature-desc"><strong>Q11:</strong> How do you ensure security?<br><strong>A:</strong> The tool is tested against attack vectors, reviewed by security experts, and audited internally.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-title">Project Management</h3>
+                        <p class="feature-desc"><strong>Q12:</strong> What compliance standards do you follow?<br><strong>A:</strong> OWASP guidelines and NIST-aligned cryptographic practices.</p>
+                        <p class="feature-desc"><strong>Q13:</strong> How are updates handled?<br><strong>A:</strong> Versioned patches are distributed internally with a 48–72 hour critical patch window.</p>
+                        <p class="feature-desc"><strong>Q14:</strong> How are milestones managed?<br><strong>A:</strong> By phases: requirements, design, development, QA, audit, UAT, and deployment.</p>
+                        <p class="feature-desc"><strong>Q15:</strong> What tools do you use?<br><strong>A:</strong> Jira, Confluence, Bitbucket, and Teams for daily standups.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-title">Closing Advice</h3>
+                        <p class="feature-desc"><strong>Q16:</strong> What was the biggest development challenge?<br><strong>A:</strong> Secure key management required careful architecture and a vault solution.</p>
+                        <p class="feature-desc"><strong>Q17:</strong> What advice for students?<br><strong>A:</strong> Learn fundamentals deeply, and take security seriously from day one.</p>
+                        <p class="feature-desc"><strong>Q18:</strong> Is software security more important now?<br><strong>A:</strong> Yes — especially for healthcare and financial data, where a breach can cost millions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+    <footer>
+        <p>&copy; 2024 Contour Software. All rights reserved.</p>
+        <p style="margin-top: 1rem; font-size: 0.85rem;">
+            Shah-e-Faisal, Karachi
+        </p>
+    </footer>
+
+    <div id="alertContainer"></div>
+    <script src="js/app.js"></script>
+</body>
+</html>
